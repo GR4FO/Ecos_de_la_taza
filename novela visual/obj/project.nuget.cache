@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "gB9Mb3YOArs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Sonichu\\source\\repos\\novela visual\\novela visual\\novela visual.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sonichu\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
